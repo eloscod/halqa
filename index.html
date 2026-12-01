@@ -310,7 +310,7 @@ function tile(x,y,w,h,label,val,size,color,T){
  rr(x,y,w,h,24);cx.lineWidth=2;cx.strokeStyle=T.bd;cx.stroke();
  cx.save();rr(x,y,w,h,24);cx.clip();cx.fillStyle=color;cx.fillRect(x,y,w,9);cx.restore();
  tx(label,x+w/2,y+54,28,"700",T.mute);
- tx(ad(val),x+w/2,y+h*0.64,size+8,"700",color,{n:1,max:w-30});
+ tx(ad(val),x+w/2,y+54+(h-54)/2+4,size+4,"700",color,{n:1,max:w-30});
 }
 
 function draw(){
